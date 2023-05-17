@@ -52,7 +52,7 @@ Für das komfortable Schreiben, und noch mehr für die ordentliche Gestaltung un
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_novelyst02.png)
 
-Beim Export erzeugt *novelyst* am Beginn jedes Abschnitts einen Kommentar mit dem Abschnittstitel. Auf diese Weise kann man mit dem Navigator zu den Abschnitten springen. Das funktioniert auch, wenn man die Anzeige der Kommentare ausschaltet.
+Beim Export erzeugt *novelyst* am Beginn jedes Abschnitts einen Kommentar mit dem Abschnittstitel. Auf diese Weise können wir mit dem Navigator zu den Abschnitten springen. Das funktioniert auch bei ausgeschalteter Kommentar-Anzeige.
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice04.png)
 

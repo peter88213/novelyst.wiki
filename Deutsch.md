@@ -62,9 +62,9 @@ Wir schreiben die Kapitel und Abschnitte nach der Bearbeitung wieder in die *yw7
 
 Ist *novelyst* zu diesem Zeitpunkt offen, laden wir einfach das Projekt neu, um die Änderungen zu sehen.
 
-Das *odt*-Manuskript wird danach nicht mehr gebraucht. Es kann gelöscht oder beim nächsten Export aus *novelyst* überschrieben werden. 
-
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_novelyst03.png)
+
+Das *odt*-Manuskript wird danach nicht mehr gebraucht. Es kann gelöscht oder beim nächsten Export aus *novelyst* überschrieben werden. 
 
 ## Ein kurzer Blick unter die Motorhaube
 

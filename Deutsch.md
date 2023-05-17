@@ -8,7 +8,7 @@ Der folgende Artikel gibt einen kurzen Einblick in die Arbeitsweise mit *novelys
 
 *LibreOffice Writer* ist als Textverarbeitungssystem durchdacht, ausgereift und überaus leistungsfähig. Man kann, wenn man will, die Benutzeroberfläche anpassen, und es gibt über Makroprogrammierung und Erweiterungen eine enorme Funktionsvielfalt und für viele Probleme eine Lösung. Dazu kommt ein logisch aufgebautes System von Stil- und Dokumentenvorlagen. LibreOffice kann Dokumente drucken, in eine Vielzahl von Dateiformaten exportieren, PDF-Druckvorlagen in guter Qualität erzeugen und E-Books erstellen. 
 
-Der *Navigator* von LibreOffice verschafft uns einen groben Überblick über die Dokumentstruktur auf Teile- und Kapitelebene.
+Der *Navigator* von LibreOffice verschafft uns einen groben Überblick über die Dokumentstruktur auf Teile- und Kapitelebene (*Überschrift 1* und *Überschrift 2*).
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice01.png)
 

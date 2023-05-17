@@ -6,7 +6,7 @@ Der folgende Artikel gibt einen kurzen Einblick in die Arbeitsweise mit *novelys
 
 ## Warum novelyst?
 
-*LibreOffice Writer* ist als Textverarbeitungssystem durchdacht, ausgereift und überaus leistungsfähig. Man kann, wenn man will, die Benutzeroberfläche anpassen, und es gibt über Makroprogrammierung und Erweiterungen eine enorme Funktionsvielfalt und für viele Probleme eine Lösung. Dazu kommt ein logisch aufgebautes System von Stil- und Dokumentenvorlagen. LibreOffice kann Dokumente drucken, in eine Vielzahl von Dateiformaten exportieren, PDF-Druckvorlagen in guter Qualität erzeugen und E-Books erstellen. 
+*LibreOffice Writer* ist als Textverarbeitungssystem durchdacht, ausgereift und überaus leistungsfähig. Man kann, wenn man will, die Benutzeroberfläche anpassen, und es gibt über Makroprogrammierung und Erweiterungen eine enorme Funktionsvielfalt und für viele Probleme eine Lösung. Dazu kommt ein logisch aufgebautes System von Format- und Dokumentenvorlagen. LibreOffice kann Dokumente drucken, in eine Vielzahl von Dateiformaten exportieren, PDF-Druckvorlagen in guter Qualität erzeugen und E-Books erstellen. 
 
 Der *Navigator* von LibreOffice verschafft uns einen groben Überblick über die Dokumentstruktur auf Teile- und Kapitelebene (*Überschrift 1* und *Überschrift 2*).
 
@@ -42,7 +42,7 @@ Es gibt einen [Texteditor als Zubehör](https://peter88213.github.io/novelyst_ed
 
 Halten wir also fest, dass *novelyst* eine Ergänzung für *LibreOffice* oder *OpenOffice* sein soll. Um den maximalen Nutzen daraus zu ziehen, sollten wir uns mit dieser Textverarbeitungssoftware auskennen. Das ist nicht schwer, denn diese Office-Programme sind sehr gut dokumentiert, und es gibt Tutorials und Hilfe im Web. 
 
-Es lohnt sich auf jeden Fall, uns mit Formatvorlagen und Dokumentvorlagen vertraut zu machen, denn dieses Konzept wird auch von *novelyst* unterstützt. Damit ist es relativ leicht, zum Schluss ein ansehnliches Druckergebnis zu erzielen. 
+Es lohnt sich auf jeden Fall, wenn wir uns mit Formatvorlagen und Dokumentvorlagen vertraut machen, denn dieses Konzept wird auch von *novelyst* unterstützt. Damit ist es relativ leicht, zum Schluss ein ansehnliches Druckergebnis zu erzielen. 
 
 Es empfiehlt sich auch, neben der unverzichtbaren [lo2yw7](https://peter88213.github.io/lo2yw7/)-Erweiterung einige Zusatzwerkzeuge wie [curly](https://peter88213.github.io/curly/), [StyleSwitcher](https://peter88213.github.io/StyleSwitcher/) und [emph](https://peter88213.github.io/emph/) zu installieren. 
 
@@ -72,7 +72,7 @@ Dies alles funktioniert deshalb, weil *novelyst* das erzeugte *odt*-Manuskript i
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice02.png)
 
-Obwohl wir diese Bereiche mit LibreOffice bearbeiten könnten, sollten wir das auf keinen Fall tun, weil sonst das Zurückschreiben zu *novelyst* eventuell nicht mehr richtig funktioniert. Wir schreiben innerhalb der vorgegebenen Bereiche (die nur sichtbar sind, wenn man *LibreOffice* die Textbegrenzungen anzeigen lässt) an unseren Abschnitten. 
+Obwohl wir diese Bereiche mit LibreOffice bearbeiten könnten, sollten wir das auf keinen Fall tun, weil sonst das Zurückschreiben zu *novelyst* eventuell nicht mehr richtig funktioniert. Wir schreiben innerhalb der vorgegebenen Bereiche (die nur erkennbar sind, wenn man *LibreOffice* die Textbegrenzungen anzeigen lässt) an unseren Abschnitten. 
 
 ## Mit der Textverarbeitung die Struktur erweitern
 
@@ -101,7 +101,7 @@ Den fertigen Roman exportieren wir als *Manuskript ohne Markierungen*.
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_novelyst04.png)
 
-Damit erhalten wir ein *odt*-Dokument ohne die oben beschriebene Bereichseinteilung. Dieses Dokument lässt sich nicht mehr ins *yw7*-Format zurückschreiben, dafür ist es aber einfacher, es umzuformatieren und in andere Formate zu exportieren. Wir können jetzt zum Beispiel eine Dokumentvorlage für den Buchdruck laden. Oder wir können den Romantext in ein Masterdokument einbetten, das Titelei, Impressum und Inhaltsverzeichnis enthält. 
+Damit erhalten wir ein *odt*-Dokument ohne die oben beschriebene Bereichseinteilung. Dieses Dokument lässt sich nicht mehr ins *yw7*-Format zurückschreiben, dafür ist es aber einfacher, es umzuformatieren oder in andere Dateiformate zu exportieren. Wir können jetzt zum Beispiel eine Dokumentvorlage für den Buchdruck laden. Oder wir können den Romantext in ein Masterdokument einbetten, das Titelei, Impressum und Inhaltsverzeichnis enthält. 
 
 Wer ein Buch mit dem DTP-Programm *QuarkXpress* setzen möchte, kann die Kapitel mit einem [Hilfsprogramm](https://peter88213.github.io/yw2xtg/) direkt aus der *yw7*-Datei heraus in ein geeignetes Austauschformat umwandeln. 
 

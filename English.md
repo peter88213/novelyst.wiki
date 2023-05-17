@@ -56,7 +56,7 @@ When exporting, *novelyst* creates a comment with the scene title at the beginni
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_LibreOffice04.png)
 
-We write the chapters and scenes back to the *yw7* project file after editing.
+We write the scenes back to the *yw7* project file after editing.
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_LibreOffice03.png)
 

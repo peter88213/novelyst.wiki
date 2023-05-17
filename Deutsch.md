@@ -74,11 +74,11 @@ Angenommen, wir wollen unser Manuskript jemandem zum Korrigieren geben, der ein 
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_novelyst05.png)
 
-Die farbig hervorgehobenen Zeilen mit den Codes in eckigen Klammern dürfen nicht angerührt werden, wollen wir Änderungen am Text zu *novelyst* zurückschreiben. Ansonsten können wir den Text aber frei bearbeiten und sogar neue Teile, Kapitel oder Abschnitte einfügen, wie oben beschrieben. 
+Die farbig hervorgehobenen Zeilen mit den Codes in eckigen Klammern dürfen nicht angerührt werden, wollen wir Änderungen am Text zu *novelyst* zurückschreiben. Ansonsten können wir den Text aber frei bearbeiten und sogar neue Abschnitte einfügen, wie oben beschrieben. Neue Teile oder Kapitel können auch per *Markdown*-Überschrift (Ein oder zwei vorangestellte Rautenzeichen `#`) eingefügt werden.  
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice05.png)
 
-Damit wäre es auch möglich, zwischendurch eine Online-Textverarbeitung wie *Google Docs* einzusetzen. Wichtig ist nur, dass wir am Ende wieder ein *odt*-Dokument haben, dass sich zu *novelyst* zurückschreiben lässt.
+Damit wäre es auch möglich, zwischendurch eine Online-Textverarbeitung wie *Google Docs* einzusetzen. Wichtig ist nur, dass wir am Ende wieder ein *odt*-Dokument haben, das sich zu *novelyst* zurückschreiben lässt.
 
 
 ## Der Roman ist fertig, was nun?

@@ -62,9 +62,9 @@ We write the chapters and scenes back to the *yw7* project file after editing.
 
 If *novelyst* is open at that time, we simply reload the project to see the changes.
 
-The *odt* manuscript is no longer needed after that. It can be deleted or overwritten the next time it is exported from *novelyst*. 
-
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_novelyst03.png)
+
+The *odt* manuscript is no longer needed after that. It can be deleted or overwritten the next time it is exported from *novelyst*. 
 
 ## A peek under the hood.
 

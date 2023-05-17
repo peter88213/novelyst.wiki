@@ -100,7 +100,7 @@ We export the finished novel as a *Manuscript without tags*.
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_novelyst04.png)
 
-This will give us an *odt* document without the sectioning described above. This document can no longer be written back to *yw7* format, but it is easier to reformat it or export it to other file formats. For example, we can now load a document template for book printing. Or we can embed the novel text in a master document that includes the front matter, imprint, and table of contents. 
+This will give us an *odt* document without the sectioning described above. This document can no longer be written back to *yw7* format, but it is easier to reformat it or export it to other file formats. For example, we can now apply a document template for book printing. Or we can embed the novel text in a master document that includes the front matter, imprint, and table of contents. 
 
 If you want to typeset a book with the DTP program *QuarkXpress*, you can use a [utility](https://peter88213.github.io/yw2xtg/) to convert the chapters directly from the *yw7* file into a matching exchange format. 
 

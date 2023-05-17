@@ -30,7 +30,7 @@ All das kann uns entweder im Vornherein bei der Planung, oder im Nachhinein bei 
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_novelyst01.png)
 
-*novelyst* ordnet den Roman in einer Baumstruktur an. Wir können Teile, Kapitel und Abschnitte erzeugen, verschieben und löschen. Teile lassen sich in Kapitel umwandeln und umgekehrt. Einzelne Teile, Kapitel und Abschnitte können als "unbenutzt" markiert, also ausgeblendet werden. Dann tragen sie nicht zur Wortzählung bei und erscheinen nicht im exportierten Manuskript.
+*novelyst* ordnet den Roman mit einer Baumstruktur. Wir können Teile, Kapitel und Abschnitte erzeugen, verschieben und löschen. Teile lassen sich in Kapitel umwandeln und umgekehrt. Einzelne Teile, Kapitel und Abschnitte können als "unbenutzt" markiert, also ausgeblendet werden. Dann tragen sie nicht zur Wortzählung bei und erscheinen nicht im exportierten Manuskript.
 
 ## Warum LibreOffice?
 

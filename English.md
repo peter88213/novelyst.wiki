@@ -58,7 +58,7 @@ When exporting, *novelyst* creates a comment with the scene title at the beginni
 
 We write the chapters and scenes back to the *yw7* project file after editing.
 
-![](https://github.com/peter88213/lo2yw7/blob/main/docs/Screenshots/lo_menu.png)
+![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_LibreOffice03.png)
 
 If *novelyst* is open at that time, we simply reload the project to see the changes.
 

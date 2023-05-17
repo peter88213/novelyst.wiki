@@ -18,7 +18,7 @@ What is metadata? If we divide our novel into parts, chapters, and scenes, for e
 
 - We can get an overview of the length of parts, chapters and scenes by the word count.
 - We can indicate the date and time of the action for each scene.
-- We can link scenes to characters, plot locations, or objects.
+- We can link scenes to characters, locations, or items.
 - We can plan and explain the internal plot structure of scenes.
 - We can annotate scenes with markers indicating the state of completion,
 - and with information about the function of the scene in the story,

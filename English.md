@@ -10,7 +10,7 @@ The following article gives a short insight into how *novelyst* works.
 
 LibreOffice's *Navigator* gives us a rough overview of the document structure at part and chapter level (*Header 1* and *Header 2*).
 
-![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice01.png)
+![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_LibreOffice01.png)
 
 What the Office program lacks is a small-scale organization of metadata for the overview of the novel, as offered by specialized authoring software. 
 
@@ -54,7 +54,7 @@ Therefore, for comfortable writing, and even more for proper layout and print ou
 
 When exporting, *novelyst* creates a comment with the scene title at the beginning of each scene. This way we can jump to the scenes with the navigator. This works even if the comment display is turned off.
 
-![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice04.png)
+![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_LibreOffice04.png)
 
 We write the chapters and scenes back to the *yw7* project file after editing.
 
@@ -70,7 +70,7 @@ The *odt* manuscript is no longer needed after that. It can be deleted or overwr
 
 This all works because *novelyst* divides the generated *odt* manuscript into *sections* that can be used to identify and correctly sort the parts, chapters and scenes when writing them back into the *yw7* format. 
 
-![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice02.png)
+![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_LibreOffice02.png)
 
 Although we could edit these sections with LibreOffice, we should definitely not do so, because otherwise writing back to *novelyst* might not work properly. We write within the given sections (which are recognizable if you let *LibreOffice* show the text boundaries) on our scenes.  
 
@@ -88,7 +88,7 @@ Suppose we want to give our manuscript to someone for proofreading who uses a di
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_novelyst05.png)
 
-![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice05.png)
+![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_LibreOffice05.png)
 
 The color highlighted lines with the codes in square brackets must not be touched if we want to write back changes to the text to *novelyst*. But otherwise we can edit the text freely and even insert new scenes as described above. New parts or chapters can also be inserted by *markdown* heading (one or two preceding hash marks `#`).  
 

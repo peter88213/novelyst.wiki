@@ -30,7 +30,7 @@ All of this can help us either in advance when planning, or afterwards when revi
 
 *novelyst* shows us the document structure down to the scene level, along with the metadata.
 
-![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_novelyst01.png)
+![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_novelyst01.png)
 
 *novelyst* organizes the novel with a tree structure. We can create, move and delete parts, chapters and scenes. Parts can be converted to chapters and vice versa. Individual parts, chapters and scenes can be marked as "unused", i.e. hidden. Then they do not contribute to the word count and do not appear in the exported manuscript.
 
@@ -50,7 +50,7 @@ It is also recommended to install some additional tools like [curly](https://pet
 
 Therefore, for comfortable writing, and even more for proper layout and print output of the novel text, we want to use LibreOffice. To do this, we first export the novel as a manuscript from *novelyst*. 
 
-![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_novelyst02.png)
+![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_novelyst02.png)
 
 When exporting, *novelyst* creates a comment with the scene title at the beginning of each scene. This way we can jump to the scenes with the navigator. This works even if the comment display is turned off.
 
@@ -63,7 +63,7 @@ If *novelyst* is open at that time, we simply reload the project to see the chan
 
 The *odt* manuscript is no longer needed after that. It can be deleted or overwritten the next time it is exported from *novelyst*. 
 
-![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_novelyst03.png)
+![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_novelyst03.png)
 
 ## A peek under the hood.
 
@@ -85,7 +85,7 @@ You cannot delete or move parts, chapters or scenes with *LibreOffice Writer*. S
 
 Suppose we want to give our manuscript to someone for proofreading who uses a different word processor, e.g. *Word*. This is not a problem at first, because *LibreOffice* can also read and write the *docx* format. However, if we were to convert our normal manuscript, this could affect the sectioning, and we would not be able to write the edited document back to *yw7* format. For this case there is the *Manuscript with visible structure tags*, which survive the conversion to other file formats and back to *odt*, unless you change or delete them by hand. 
 
-![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_novelyst05.png)
+![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_novelyst05.png)
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice05.png)
 
@@ -97,7 +97,7 @@ This would also make it possible to use an online word processor like *Google Do
 
 We export the finished novel as a *Manuscript without tags*. 
 
-![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_novelyst04.png)
+![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_novelyst04.png)
 
 This will give us an *odt* document without the sectioning described above. This document can no longer be written back to *yw7* format, but it is easier to reformat it or export it to other file formats. For example, we can now load a document template for book printing. Or we can embed the novel text in a master document that includes the front matter, imprint, and table of contents. 
 

@@ -26,7 +26,7 @@ In seiner Grundausstattung dient *novelyst* also dazu, die Romanstruktur zu erze
 
 Es gibt einen [Texteditor als Zubehör](https://peter88213.github.io/novelyst_editor/) ("Plugin"), mit dem sich die Abschnitte bearbeiten lassen. Mit diesem Plugin könnten wir *novelyst* auch als eigenständiges Autorenprogramm einsetzen, wie z.B. *yWriter* oder *Scrivener*. Dafür ist *novelyst* jedoch nicht gedacht, denn der Texteditor ist dazu einfach zu primitiv: Er hat keine Suchfunktion, keine Rechtschreibkontrolle und bietet nur eingeschränkte Bearbeitungsmöglichkeiten. Er dient dazu, auf die Schnelle mal einen Tippfehler zu korrigieren, oder auch einen "Wordsprint" zu machen, bei dem es nicht auf die Rechtschreibung ankommt.
 
-Halten wir also fest, dass *novelyst* eine Ergänzung für *LibreOffice* oder *OpenOffice* sein soll. Um den naximalen Nutzen daraus zu ziehen, sollten wir uns mit dieser Textverarbeitungssoftware auskennen. Das ist nicht schwer, denn diese Office-Programme sind sehr gut dokumentiert, und es gibt Tutorials und Hilfe im Web. 
+Halten wir also fest, dass *novelyst* eine Ergänzung für *LibreOffice* oder *OpenOffice* sein soll. Um den maximalen Nutzen daraus zu ziehen, sollten wir uns mit dieser Textverarbeitungssoftware auskennen. Das ist nicht schwer, denn diese Office-Programme sind sehr gut dokumentiert, und es gibt Tutorials und Hilfe im Web. 
 
 Es lohnt sich auf jeden Fall, wenn wir uns mit Formatvorlagen und Dokumentvorlagen auskennen, denn dieses Konzept wird auch von *novelyst* unterstützt. Damit ist es relativ leicht, zum Schluss eine hübsche Druckvorlage zu gestalten. 
 
@@ -38,7 +38,7 @@ Für das komfortable Schreiben, und noch mehr für die ordentliche Gestaltung un
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_novelyst02.png)
 
-Beim Export erzeugt *novelyst* am Beginn jedes Abschnitts einen Kommentar mit dem Abschnittstitel. Auf diese Weise kann man die Abschnitte im Navigator auswählen.
+Beim Export erzeugt *novelyst* am Beginn jedes Abschnitts einen Kommentar mit dem Abschnittstitel. Auf diese Weise kann man mit dem Navigator zu den Abschnitten springen. Das funktioniert auch, wenn man die Anzeige der Kommentare ausschaltet.
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice04.png)
 

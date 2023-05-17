@@ -42,7 +42,7 @@ Es gibt einen [Texteditor als Zubehör](https://peter88213.github.io/novelyst_ed
 
 Halten wir also fest, dass *novelyst* eine Ergänzung für *LibreOffice* oder *OpenOffice* sein soll. Um den maximalen Nutzen daraus zu ziehen, sollten wir uns mit dieser Textverarbeitungssoftware auskennen. Das ist nicht schwer, denn diese Office-Programme sind sehr gut dokumentiert, und es gibt Tutorials und Hilfe im Web. 
 
-Es lohnt sich auf jeden Fall, wenn wir uns mit Formatvorlagen und Dokumentvorlagen auskennen, denn dieses Konzept wird auch von *novelyst* unterstützt. Damit ist es relativ leicht, zum Schluss eine hübsche Druckvorlage zu gestalten. 
+Es lohnt sich auf jeden Fall, uns mit Formatvorlagen und Dokumentvorlagen vertraut zu machen, denn dieses Konzept wird auch von *novelyst* unterstützt. Damit ist es relativ leicht, zum Schluss ein ansehnliches Druckergebnis zu erzielen. 
 
 Es empfiehlt sich auch, neben der unverzichtbaren [lo2yw7](https://peter88213.github.io/lo2yw7/)-Erweiterung einige Zusatzwerkzeuge wie [curly](https://peter88213.github.io/curly/), [StyleSwitcher](https://peter88213.github.io/StyleSwitcher/) und [emph](https://peter88213.github.io/emph/) zu installieren. 
 

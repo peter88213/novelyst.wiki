@@ -56,7 +56,7 @@ Beim Export erzeugt *novelyst* am Beginn jedes Abschnitts einen Kommentar mit de
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice04.png)
 
-Wir schreiben die Kapitel und Abschnitte nach der Bearbeitung wieder in die *yw7*-Projektdatei zurück.
+Wir schreiben die Abschnitte nach der Bearbeitung wieder in die *yw7*-Projektdatei zurück.
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice03.png)
 

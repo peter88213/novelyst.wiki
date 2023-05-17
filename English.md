@@ -72,7 +72,7 @@ This all works because *novelyst* divides the generated *odt* manuscript into *s
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_LibreOffice02.png)
 
-Although we could edit these sections with LibreOffice, we should definitely not do so, because otherwise writing back to *novelyst* might not work properly. We write within the given sections (which are recognizable if you let *LibreOffice* show the text boundaries) on our scenes.  
+Although we could edit the section structure with LibreOffice, we should definitely not do so, because otherwise writing back to *novelyst* might not work properly. We write within the given sections (which are recognizable if you let *LibreOffice* show the text boundaries) on our scenes.  
 
 ## Extending the structure with the word processor
 

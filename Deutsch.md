@@ -62,7 +62,7 @@ Wir schreiben die Kapitel und Abschnitte nach der Bearbeitung wieder in die *yw7
 
 Das *odt*-Manuskript wird danach nicht mehr gebraucht. Es kann gelöscht oder beim nächsten Export aus *novelyst* überschrieben werden. 
 
-Ist *novelyst* zu diesem Zeitpunkt offen, kann man ganz einfach das Projekt neu laden, um die Änderungen zu sehen.
+Ist *novelyst* zu diesem Zeitpunkt offen, aden wir einfach das Projekt neu, um die Änderungen zu sehen.
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_novelyst03.png)
 
@@ -72,7 +72,7 @@ Dies alles funktioniert deshalb, weil *novelyst* das erzeugte *odt*-Manuskript i
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice02.png)
 
-Obwohl man diese Bereiche mit LibreOffice bearbeiten könnte, sollte man das auf keinen Fall tun, weil sonst das Zurückschreiben zu *novelyst* eventuell nicht mehr richtig funktioniert. Wir schreiben innerhalb der vorgegebenen Bereiche (die nur sichtbar sind, wenn man *LibreOffice* die Textbegrenzungen anzeigen lässt) an unseren Abschnitten. 
+Obwohl wir diese Bereiche mit LibreOffice bearbeiten könnten, sollten wir das auf keinen Fall tun, weil sonst das Zurückschreiben zu *novelyst* eventuell nicht mehr richtig funktioniert. Wir schreiben innerhalb der vorgegebenen Bereiche (die nur sichtbar sind, wenn man *LibreOffice* die Textbegrenzungen anzeigen lässt) an unseren Abschnitten. 
 
 ## Mit der Textverarbeitung die Struktur erweitern
 

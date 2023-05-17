@@ -19,7 +19,7 @@ Was sind Metadaten? Wenn wir unseren Roman in Teile, Kapitel und Abschnitte unte
 - Wir können uns über die Wortanzahl einen Überblick über die Länge von Teilen, Kapiteln und Abschnitten verschaffen.
 - Wir können zu jedem Abschnitt Datum und Zeit der Handlung angeben.
 - Wir können Abschnitte mit Figuren, Handlungsorten oder Gegenständen verknüpfen.
-- Wir können die Handlungsstruktur von Abschnitten planen und erklären.
+- Wir können die innere Handlungsstruktur von Abschnitten planen und erklären.
 - Wir können Abschnitte mit Markierungen zum Grad der Fertigstellung versehen,
 - und mit Informationen zur Funktion des Abschnitts in der Geschichte,
 - und wir können Abschnitten Notizen anhängen.
@@ -60,9 +60,9 @@ Wir schreiben die Kapitel und Abschnitte nach der Bearbeitung wieder in die *yw7
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice03.png)
 
-Das *odt*-Manuskript wird danach nicht mehr gebraucht. Es kann gelöscht oder beim nächsten Export aus *novelyst* überschrieben werden. 
-
 Ist *novelyst* zu diesem Zeitpunkt offen, laden wir einfach das Projekt neu, um die Änderungen zu sehen.
+
+Das *odt*-Manuskript wird danach nicht mehr gebraucht. Es kann gelöscht oder beim nächsten Export aus *novelyst* überschrieben werden. 
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_novelyst03.png)
 

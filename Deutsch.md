@@ -54,7 +54,7 @@ Ist *novelyst* zu diesem Zeitpunkt offen, kann man ganz einfach das Projekt neu 
 
 ## Ein kurzer Blick unter die Motorhaube
 
-Dies alles funktioniert deshalb, weil *novelyst* das erzeugte *odt*-Manuskript in *Bereiche* aufteilt, mit deren Hilfe die Teile, Kapitel und Abschnitte beim Zurückschreiben in das *yw7*-Format richtig einsortiert werden können. 
+Dies alles funktioniert deshalb, weil *novelyst* das erzeugte *odt*-Manuskript in *Bereiche* aufteilt, mit deren Hilfe die Teile, Kapitel und Abschnitte beim Zurückschreiben in das *yw7*-Format identifiziert und richtig einsortiert werden können. 
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice02.png)
 

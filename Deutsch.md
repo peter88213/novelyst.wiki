@@ -84,7 +84,11 @@ Damit wäre es auch möglich, zwischendurch eine Online-Textverarbeitung wie *Go
 
 ## Der Roman ist fertig, was nun?
 
-Den fertigen Roman exportieren wir als *Manuskript ohne Markierungen*. Damit erhalten wir ein *odt*-Dokument ohne die oben beschriebene Bereichseinteilung. Dieses Dokument lässt sich nicht mehr ins *yw7*-Format zurückschreiben, dafür ist es aber einfacher, es umzuformatieren und in andere Formate zu exportieren. Wir können jetzt zum Beispiel eine Dokumentvorlage für den Buchdruck laden. Oder wir können den Romantext in ein Masterdokument einbetten, das Titelei, Impressum und Inhaltsverzeichnis enthält. 
+Den fertigen Roman exportieren wir als *Manuskript ohne Markierungen*. 
+
+![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_novelyst04.png)
+
+Damit erhalten wir ein *odt*-Dokument ohne die oben beschriebene Bereichseinteilung. Dieses Dokument lässt sich nicht mehr ins *yw7*-Format zurückschreiben, dafür ist es aber einfacher, es umzuformatieren und in andere Formate zu exportieren. Wir können jetzt zum Beispiel eine Dokumentvorlage für den Buchdruck laden. Oder wir können den Romantext in ein Masterdokument einbetten, das Titelei, Impressum und Inhaltsverzeichnis enthält. 
 
 Wer ein Buch mit dem DTP-Programm *QuarkXpress* setzen möchte, kann die Kapitel mit einem [Hilfsprogramm](https://peter88213.github.io/yw2xtg/) direkt aus der *yw7*-Datei heraus in ein geeignetes Austauschformat umwandeln. 
 

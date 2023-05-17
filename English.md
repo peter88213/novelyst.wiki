@@ -66,7 +66,7 @@ If *novelyst* is open at that time, we simply reload the project to see the chan
 
 The *odt* manuscript is no longer needed after that. It can be deleted or overwritten the next time it is exported from *novelyst*. 
 
-## A peek under the hood.
+## A peek under the hood
 
 This all works because *novelyst* divides the generated *odt* manuscript into *sections* that can be used to identify and correctly sort the parts, chapters and scenes when writing them back into the *yw7* format. 
 

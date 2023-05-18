@@ -82,18 +82,6 @@ No, it is possible to split existing scenes by simply inserting a new heading (p
 
 You cannot delete or move parts, chapters or scenes with *LibreOffice Writer*. Such changes are feasible, but have no effect when writing back to *yw7* format. 
 
-## Excursions into alien worlds
-
-Suppose we want to give our manuscript to someone for proofreading who uses a different word processor, e.g. *Word*. This is not a problem at first, because *LibreOffice* can also read and write the *docx* format. However, if we were to convert our normal manuscript, this could affect the sectioning, and we would not be able to write the edited document back to *yw7* format. For this case there is the *Manuscript with visible structure tags*, which survive the conversion to other file formats and back to *odt*, unless you change or delete them by hand. 
-
-![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_novelyst05.png)
-
-![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_LibreOffice05.png)
-
-The color highlighted lines with the codes in square brackets must not be touched if we want to write back changes to the text to *novelyst*. But otherwise we can edit the text freely and even insert new scenes as described above. New parts or chapters can also be inserted by *markdown* heading (one or two preceding hash marks `#`).  
-
-This would also make it possible to use an online word processor like *Google Docs* in between. The only important thing is that at the end we again have an *odt* document that can be written back to *novelyst*.
-
 ## The novel is finished, what now?
 
 We export the finished novel as a *Manuscript without tags*. 

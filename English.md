@@ -36,7 +36,7 @@ All of this can help us either in advance when planning, or afterwards when revi
 
 ## Why LibreOffice?
 
-In its basic configuration, *novelyst* thus serves to create, modify and document the novel structure. It contains the complete novel together with the metadata and other data for research (e.g. character and location descriptions) in a single file with the extension *yw7*. 
+In its basic configuration, *novelyst* thus serves to create, modify and document the novel structure. It stores the complete novel together with the metadata and other data for research (e.g. character and location descriptions) in a single file with the extension *yw7*. 
 
 There is a [text editor as accessory](https://peter88213.github.io/novelyst_editor/) ("plugin") that can be used to edit the scenes. With this plugin we could also use *novelyst* as a standalone writing program, like *yWriter* or *Scrivener*. However, *novelyst* is not meant for that, because the text editor is just too primitive for that: It has no search function, no spell checker, and offers only limited editing possibilities. It serves to quickly correct a typo, or to make a "wordsprint", where spelling is not important.
 

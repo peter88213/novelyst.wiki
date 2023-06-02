@@ -6,7 +6,7 @@ The following article gives a short insight into how *novelyst* works.
 
 ## Why novelyst?
 
-*LibreOffice Writer* as a word processor is well designed, mature and extremely powerful. You can, if you want, customize the user interface, and there is an enormous variety of functions via macro programming and extensions, and a solution for many problems. In addition, there is a logically structured system of format and document templates. LibreOffice can print documents, export to a variety of file formats, generate good quality PDF print templates, and create e-books. 
+*LibreOffice Writer* is a well designed, mature and extremely powerful word processor. You can customize the user interface if you want, and there is an enormous variety of functions through macro programming and extensions, and solutions for many problems. In addition, there is a logically structured system of format and document templates. LibreOffice can print documents, export to a variety of file formats, generate good quality PDF print templates, and create e-books. 
 
 LibreOffice's *Navigator* gives us a rough overview of the document structure at part and chapter level (*Header 1* and *Header 2*).
 

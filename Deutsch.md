@@ -6,7 +6,7 @@ Der folgende Artikel gibt einen kurzen Einblick in die Arbeitsweise mit *novelys
 
 ## Warum novelyst?
 
-*LibreOffice Writer* ein durchdachtes, ausgereiftes und überaus leistungsfähiges Textverarbeitungssystem. Man kann die Benutzeroberfläche anpassen, wenn man will, und es gibt über Makroprogrammierung und Erweiterungen eine enorme Funktionsvielfalt und für viele Probleme eine Lösung. Dazu kommt ein logisch aufgebautes System von Format- und Dokumentenvorlagen. LibreOffice kann Dokumente drucken, in eine Vielzahl von Dateiformaten exportieren, PDF-Druckvorlagen in guter Qualität erzeugen und E-Books erstellen. 
+*LibreOffice Writer* ein durchdachtes, ausgereiftes und überaus leistungsfähiges Textverarbeitungsprogramm. Man kann die Benutzeroberfläche anpassen, wenn man will, und es gibt über Makroprogrammierung und Erweiterungen eine enorme Funktionsvielfalt und für viele Probleme eine Lösung. Dazu kommt ein logisch aufgebautes System von Format- und Dokumentenvorlagen. LibreOffice kann Dokumente drucken, in eine Vielzahl von Dateiformaten exportieren, PDF-Druckvorlagen in guter Qualität erzeugen und E-Books erstellen. 
 
 Der *Navigator* von LibreOffice verschafft uns einen groben Überblick über die Dokumentstruktur auf Teile- und Kapitelebene (*Überschrift 1* und *Überschrift 2*).
 

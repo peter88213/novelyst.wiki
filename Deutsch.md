@@ -44,7 +44,7 @@ Halten wir also fest, dass *novelyst* eine Ergänzung für *LibreOffice* oder *O
 
 Es lohnt sich auf jeden Fall, wenn wir uns mit Formatvorlagen und Dokumentvorlagen vertraut machen, denn dieses Konzept wird auch von *novelyst* unterstützt. Damit ist es relativ leicht, zum Schluss ein ansehnliches Druckergebnis zu erzielen. 
 
-Es empfiehlt sich auch, neben der unverzichtbaren [lo2yw7](https://peter88213.github.io/lo2yw7/)-Erweiterung einige Zusatzwerkzeuge wie [curly](https://peter88213.github.io/curly/), [StyleSwitcher](https://peter88213.github.io/StyleSwitcher/) und [emph](https://peter88213.github.io/emph/) zu installieren. 
+Es empfiehlt sich auch, neben der unverzichtbaren [yw-cnv](https://peter88213.github.io/yw-cnv/)-Erweiterung einige Zusatzwerkzeuge wie [curly](https://peter88213.github.io/curly/), [StyleSwitcher](https://peter88213.github.io/StyleSwitcher/) und [emph](https://peter88213.github.io/emph/) zu installieren. 
 
 ## Ein Bearbeitungszyklus
 

@@ -44,7 +44,7 @@ So let's keep in mind that *novelyst* is supposed to be a supplement for *LibreO
 
 It is definitely worthwhile if we familiarize ourselves with styles and document templates, because this concept is also supported by *novelyst*. This makes it relatively easy to achieve a respectable print result in the end. 
 
-It is also recommended to install some additional tools like [curly](https://peter88213.github.io/curly/), [StyleSwitcher](https://peter88213.github.io/StyleSwitcher/) and [emph](https://peter88213.github.io/emph/) besides the indispensable [lo2yw7](https://peter88213.github.io/lo2yw7/) extension. 
+It is also recommended to install some additional tools like [curly](https://peter88213.github.io/curly/), [StyleSwitcher](https://peter88213.github.io/StyleSwitcher/) and [emph](https://peter88213.github.io/emph/) besides the indispensable [yw-cnv](https://peter88213.github.io/yw-cnv/) extension. 
 
 ## An editing cycle
 

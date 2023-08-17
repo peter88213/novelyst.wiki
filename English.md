@@ -104,7 +104,7 @@ Now we can use an online word processor like *Google Docs* in between. After upl
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_GoogleDocs01.png)
 
-After downloading it as *.odt*, we move the document from the download folder to the project folder, where the *.yw7* project file is. Then we can transfer the changes to the project, either with *LibreOffice* or with [yw2OO](https://peter88213.github.io/yW2OO/). 
+After downloading it as *.odt*, we move the document from the download folder to the project folder, where the *.yw7* project file is. Then we can transfer the changes to the project, either with *LibreOffice/yw-cnv* or with [yw2OO](https://peter88213.github.io/yW2OO/). 
 
 ---
 

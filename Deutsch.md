@@ -106,7 +106,7 @@ Damit ist es nun möglich, zwischendurch eine Online-Textverarbeitung wie *Googl
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_GoogleDocs01.png)
 
-Nach dem Download als *.odt* verschieben wir das Dokument aus dem Download-Ordner in den Projektordner, wo die *.yw7*-Projektdatei liegt. Dann können wir die Änderungen in das Projekt übernehmen, entweder mit *LibreOffice* oder mit [yw2OO](https://peter88213.github.io/yW2OO/). 
+Nach dem Download als *.odt* verschieben wir das Dokument aus dem Download-Ordner in den Projektordner, wo die *.yw7*-Projektdatei liegt. Dann können wir die Änderungen in das Projekt übernehmen, entweder mit *LibreOffice/yw-cnv* oder mit [yw2OO](https://peter88213.github.io/yW2OO/). 
 
 ---
 

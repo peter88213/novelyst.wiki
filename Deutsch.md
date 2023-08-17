@@ -46,6 +46,8 @@ Es lohnt sich auf jeden Fall, wenn wir uns mit Formatvorlagen und Dokumentvorlag
 
 Es empfiehlt sich auch, neben der unverzichtbaren [yw-cnv](https://peter88213.github.io/yw-cnv/)-Erweiterung einige Zusatzwerkzeuge wie [curly](https://peter88213.github.io/curly/), [StyleSwitcher](https://peter88213.github.io/StyleSwitcher/) und [emph](https://peter88213.github.io/emph/) zu installieren. 
 
+---
+
 ## Ein Bearbeitungszyklus
 
 Für das komfortable Schreiben, und noch mehr für die ordentliche Gestaltung und die Druckausgabe des Romantexts wollen wir deshalb LibreOffice verwenden. Dazu exportieren wir den Roman zunächst als Manuskript aus *novelyst*. 
@@ -66,6 +68,8 @@ Ist *novelyst* zu diesem Zeitpunkt offen, laden wir einfach das Projekt neu, um 
 
 Das *odt*-Manuskript wird danach nicht mehr gebraucht. Es kann gelöscht oder beim nächsten Export aus *novelyst* überschrieben werden. 
 
+---
+
 ## Ein kurzer Blick unter die Motorhaube
 
 Dies alles funktioniert deshalb, weil *novelyst* das erzeugte *odt*-Manuskript in *Bereiche* aufteilt, mit deren Hilfe die Teile, Kapitel und Abschnitte beim Zurückschreiben in das *yw7*-Format identifiziert und richtig einsortiert werden können. 
@@ -74,6 +78,8 @@ Dies alles funktioniert deshalb, weil *novelyst* das erzeugte *odt*-Manuskript i
 
 Obwohl wir diese Bereichsstruktur mit LibreOffice bearbeiten könnten, sollten wir das auf keinen Fall tun, weil sonst das Zurückschreiben zu *novelyst* eventuell nicht mehr richtig funktioniert. Wir schreiben innerhalb der vorgegebenen Bereiche (die erkennbar sind, wenn man *LibreOffice* die Textbegrenzungen anzeigen lässt) an unseren Abschnitten. 
 
+---
+
 ## Mit der Textverarbeitung die Struktur erweitern
 
 Was aber, wenn wir ein neues Kapitel oder einen neuen Abschnitt brauchen? Müssen wir dazu jedesmal zu *novelyst* wechseln? 
@@ -81,6 +87,8 @@ Was aber, wenn wir ein neues Kapitel oder einen neuen Abschnitt brauchen? Müsse
 Nein, es ist möglich, existierende Abschnitte zu teilen, indem wir einfach eine neue Überschrift einfügen (Teil oder Kapitel), oder eine neue Zeile mit einer speziellen Markierung beginnen (`###` für einen neuen Abschnitt). Beim nächsten Export von *LibreOffice Writer* zu *yw7* wird die Romanstruktur dann automatisch erweitert. Auf diese Weise kann man große Romanpassagen mit der Textverarbeitung schreiben, ohne ständig zu *novelyst* zurückgehen zu müssen. *novelyst* sperrt das Projekt in der Zwischenzeit gegen Bearbeitung, damit der Roman nicht versehentlich in zwei unterschiedlichen Programmen zur selben Zeit geändert wird. 
 
 Was mit *LibreOffice Writer* nicht geht: Teile, Kapitel oder Abschnitte löschen oder verschieben. Derartige Änderungen sind zwar machbar, wirken sich aber beim Zurückschreiben ins *yw7*-Format nicht aus. 
+
+---
 
 ## Ausflüge in fremde Welten
 
@@ -93,6 +101,10 @@ Angenommen, wir wollen unser Manuskript jemandem zum Korrigieren geben, der ein 
 Die farbig hervorgehobenen Zeilen mit den Codes in eckigen Klammern dürfen nicht angerührt werden, wollen wir Änderungen am Text zu *novelyst* zurückschreiben. Ansonsten können wir den Text aber frei bearbeiten und sogar neue Abschnitte einfügen, wie oben beschrieben. Neue Teile oder Kapitel können auch per *Markdown*-Überschrift (Ein oder zwei vorangestellte Rautenzeichen `#`) eingefügt werden.  
 
 Damit wäre es auch möglich, zwischendurch eine Online-Textverarbeitung wie *Google Docs* einzusetzen. Wichtig ist nur, dass wir am Ende wieder ein *odt*-Dokument haben, das sich zu *novelyst* zurückschreiben lässt.
+
+![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_GoogleDocs01.png)
+
+---
 
 ## Der Roman ist fertig, was nun?
 

@@ -96,6 +96,8 @@ Angenommen, wir wollen unser Manuskript jemandem zum Korrigieren geben, der ein 
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_novelyst05.png)
 
+So sieht das Dokument in _LibreOffice Writer_ aus:
+
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_LibreOffice05.png)
 
 Die farbig hervorgehobenen Zeilen mit den Codes in eckigen Klammern dürfen nicht angerührt werden, wollen wir Änderungen am Text zu *novelyst* zurückschreiben. Ansonsten können wir den Text aber frei bearbeiten und sogar neue Abschnitte einfügen, wie oben beschrieben. Neue Teile oder Kapitel können auch per *Markdown*-Überschrift (Ein oder zwei vorangestellte Rautenzeichen `#`) eingefügt werden.  

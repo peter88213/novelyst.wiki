@@ -100,11 +100,12 @@ This is how the document looks in *LibreOffice Writer*:
 
 The color highlighted lines with the codes in square brackets must not be touched if we want to write back changes to the text to *novelyst*. But otherwise we can edit the text freely and even insert new scenes as described above. New parts or chapters can also be inserted by *markdown* heading (one or two preceding hash marks `#`).  
 
-Now we can use an online word processor like *Google Docs* in between. After uploading we can edit dhe document online:
+Now we can use an online word processor like *Google Docs* in between. After uploading we can edit the document online:
 
 ![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_GoogleDocs01.png)
 
 After downloading it as *.odt*, we move the document from the download folder to the project folder, where the *.yw7* project file is. Then we can transfer the changes to the project, either with *LibreOffice* or with [yw2OO](https://peter88213.github.io/yW2OO/). 
+
 ---
 
 ## The novel is finished, what now?

@@ -102,7 +102,7 @@ Die farbig hervorgehobenen Zeilen mit den Codes in eckigen Klammern dürfen nich
 
 Damit wäre es auch möglich, zwischendurch eine Online-Textverarbeitung wie *Google Docs* einzusetzen. Wichtig ist nur, dass wir am Ende wieder ein *odt*-Dokument haben, das sich zu *novelyst* zurückschreiben lässt.
 
-![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_GoogleDocs01.png)
+![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_de_GoogleDocs01.png)
 
 ---
 

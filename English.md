@@ -46,6 +46,8 @@ It is definitely worthwhile if we familiarize ourselves with styles and document
 
 It is also recommended to install some additional tools like [curly](https://peter88213.github.io/curly/), [StyleSwitcher](https://peter88213.github.io/StyleSwitcher/) and [emph](https://peter88213.github.io/emph/) besides the indispensable [yw-cnv](https://peter88213.github.io/yw-cnv/) extension. 
 
+---
+
 ## An editing cycle
 
 Therefore, for comfortable writing, and even more for proper layout and print output of the novel text, we want to use LibreOffice. To do this, we first export the novel as a manuscript from *novelyst*. 
@@ -66,6 +68,8 @@ If *novelyst* is open at that time, we simply reload the project to see the chan
 
 The *odt* manuscript is no longer needed after that. It can be deleted or overwritten the next time it is exported from *novelyst*. 
 
+---
+
 ## A peek under the hood
 
 This all works because *novelyst* divides the generated *odt* manuscript into *sections* that can be used to identify and correctly sort the parts, chapters and scenes when writing them back into the *yw7* format. 
@@ -82,6 +86,8 @@ No, it is possible to split existing scenes by simply inserting a new heading (p
 
 You cannot delete or move parts, chapters or scenes with *LibreOffice Writer*. Such changes are feasible, but have no effect when writing back to *yw7* format. 
 
+---
+
 ## Excursions into alien worlds
 
 Suppose we want to give our manuscript to someone for proofreading who uses a different word processor, e.g. *Word*. This is not a problem at first, because *LibreOffice* can also read and write the *docx* format. However, if we were to convert our normal manuscript, this could affect the sectioning, and we would not be able to write the edited document back to *yw7* format. For this case there is the *Manuscript with visible structure tags*, which survive the conversion to other file formats and back to *odt*, unless you change or delete them by hand. 
@@ -93,6 +99,10 @@ Suppose we want to give our manuscript to someone for proofreading who uses a di
 The color highlighted lines with the codes in square brackets must not be touched if we want to write back changes to the text to *novelyst*. But otherwise we can edit the text freely and even insert new scenes as described above. New parts or chapters can also be inserted by *markdown* heading (one or two preceding hash marks `#`).  
 
 This would also make it possible to use an online word processor like *Google Docs* in between. The only important thing is that at the end we again have an *odt* document that can be written back to *novelyst*.
+
+![](https://github.com/peter88213/novelyst/blob/main/docs/Screenshots/w_en_GoogleDocs01.png)
+
+---
 
 ## The novel is finished, what now?
 

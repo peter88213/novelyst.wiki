@@ -1,5 +1,7 @@
 # novelyst - Einführung
 
+**BITTE BEACHTEN:** Dieses Programm wurde durch [novelibre](https://github.com/peter88213/novelibre) ersetzt. 
+
 [novelyst](https://peter88213.github.io/novelyst/) ist ein Organisationswerkzeug für das Romanschreiben mit *LibreOffice Writer* oder *OpenOffice Writer*. Es ist in Python geschrieben und sollte auf unterschiedlichen Betriebssystemen laufen, für die *Python* verfügbar ist, und zwar mindestens in der Version 3.6. Getestet wurde *novelyst* bisher unter Windows (Vista, 7 und 10), sowie unter Linux (Xubuntu). 
 
 Der folgende Artikel gibt einen kurzen Einblick in die Arbeitsweise mit *novelyst*. 

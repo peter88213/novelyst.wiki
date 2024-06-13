@@ -1,5 +1,5 @@
 Welcome to the novelyst wiki!
 
-[[English]]
+[[English|https://peter88213.github.io/novelyst/introduction]]
 
-[[Deutsch]]
+[[Deutsch|https://peter88213.github.io/novelyst/de/introduction]]
